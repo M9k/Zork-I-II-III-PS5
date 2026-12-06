@@ -1,0 +1,42 @@
+open mailbox
+read leaflet
+drop leaflet
+south
+east
+open window
+enter
+open sack
+take garlic
+west
+take lamp
+move rug
+open trap door
+take sword
+turn on lamp
+down
+save
+north
+kill troll with sword
+kill troll with sword
+kill troll with sword
+kill troll with sword
+kill troll with sword
+kill troll with sword
+restore
+look
+south
+east
+take painting
+north
+drop sword
+drop garlic
+up
+west
+open case
+put painting in case
+score
+inventory
+diagnose
+xyzzy
+quit
+y

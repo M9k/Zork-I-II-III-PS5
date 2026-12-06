@@ -1,0 +1,49 @@
+As in a dream, you see yourself tumbling down a great, dark staircase. All about you are shadowy images of struggles against fierce opponents and diabolical traps. These give way to another round of images: of imposing stone figures, a cool, clear lake, and, now, of an old, yet oddly youthful man. He turns toward you slowly, his long, silver hair dancing about him in a fresh breeze. "You have reached the final test, my friend! You are proved clever and powerful, but this is not yet enough! Seek me when you feel yourself worthy!" The dream dissolves around you as his last words echo through the void....
+
+ZORK III: The Dungeon Master
+Infocom interactive fiction - a fantasy story
+Copyright 1982, 1983, 1984, 1986 Infocom, Inc. All rights reserved.
+ZORK is a registered trademark of Infocom, Inc.
+Release 25 / Serial number 860811
+
+Endless Stair
+You are at the bottom of a seemingly endless stair, winding its way upward beyond your vision. An eerie light, coming from all around you, casts strange shadows on the walls. To the south is a dark and winding trail.
+Your old friend, the brass lantern, is at your feet.
+
+>take lamp
+Taken.
+
+>turn on lamp
+The lamp is now on.
+
+>south
+Junction
+You are at the junction of a north-south passage and an east-west passage. To the north, you can make out the bottom of a stairway. The ways to the east and south are relatively cramped, but a wider trail leads to the west.
+Standing before you is a great rock. Imbedded within it is an Elvish sword.
+
+>save
+Ok.
+
+>north
+Endless Stair
+
+>restore
+Ok.
+
+>look
+Junction
+You are at the junction of a north-south passage and an east-west passage. To the north, you can make out the bottom of a stairway. The ways to the east and south are relatively cramped, but a wider trail leads to the west.
+Standing before you is a great rock. Imbedded within it is an Elvish sword.
+
+>inventory
+You are carrying:
+  A lamp (providing light)
+
+>score
+Your potential is 0 of a possible 7, in 5 moves.
+
+>quit
+Your potential is 0 of a possible 7, in 5 moves.
+Do you wish to leave the game? (Y is affirmative): >y
+
+[quit]

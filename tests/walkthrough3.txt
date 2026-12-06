@@ -1,0 +1,11 @@
+take lamp
+turn on lamp
+south
+save
+north
+restore
+look
+inventory
+score
+quit
+y

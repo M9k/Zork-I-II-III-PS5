@@ -1,0 +1,33 @@
+# build products (regenerate with `make`; build/gen holds the generated headers)
+build/
+output/*
+!output/.gitkeep
+
+# PS5 / compiled binaries, wherever they end up
+*.elf
+*.self
+*.bin
+*.prx
+*.sprx
+*.ffpfsc
+*.ffpfs
+*.ffpkg
+*.pkg
+*.exfat
+*.o
+*.a
+*.so
+
+# third-party dependencies live outside the repo (../deps), never vendor them
+deps/
+.deps/
+
+# local settings / editors / OS
+.env
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+__pycache__/
+*.pyc
